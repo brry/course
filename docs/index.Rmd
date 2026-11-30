@@ -119,6 +119,7 @@ or a few manually at `Tools` -> `Modify Keyboard Shortcuts` (search with part of
 -----
 
 To **manually change RStudio settings** if you don't want to run the script,\
+*press `CTRL` + `SHIFT` + `P` and search for the settings (wording slightly differs sometimes)*, or\
 go to  `Tools` -> `Global Options`:
 
 
@@ -144,6 +145,7 @@ go to  `Tools` -> `Global Options`:
 # Hide hidden files (.git, .Rproj.user, ...) when "Show hidden files" is off:
 rstudioapi::writeRStudioPreference("always_shown_extensions", list())
 rstudioapi::writeRStudioPreference("always_shown_files", list())
+# Toggled with keyboard shortcut in rskey, see above
 ```
 
 matter of taste:
