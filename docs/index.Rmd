@@ -808,6 +808,9 @@ The internet
 *(sorted by publication time, hoping that some of the older problems get solved over time)*  
 *note also the ever growing [AI incident](https://incidentdatabase.ai/summaries/incidents/) databases*
 
+- 2026-11 Claude agents don't sufficiently follow their own [consitution](https://asteriskmag.substack.com/p/how-much-does-claudes-constitution) to be safe, ethical and helpful
+- 2026-10 Agents [need a lot of scaffolding context](https://teusch.substack.com/p/onboarding-ai-for-fun-and-profit) to be helfpul
+- 2026-10 Outside coding, generative AI has [negative effects on society](https://garymarcus.substack.com/p/will-generative-ai-do-more-harm-than)
 - 2026-09 Agentic coding leads to [slop, alienation, deskilling and team fallout](https://distantprovince.substack.com/p/the-four-horsemen-of-agentic-coding)
 - 2026-09 openAI reveals yet more [safety issues](https://www.cbsnews.com/news/openai-6-more-incidents-unexpected-or-concerning-ai-behavior/)
 - 2026-09 OpenAI disrespecting IP may cause [damage to open science](https://garymarcus.substack.com/p/two-dire-warnings-one-from-terence)
@@ -837,6 +840,7 @@ The internet
 - 2026-03: measured [productivity gains are lower than perceived](https://www.nber.org/papers/w34984)
 - 2026-03: Gen-AI-assisted changes cause outages, [decrease maintainability](https://garymarcus.substack.com/p/a-spate-of-outages-including-incidents)
 - 2026-02: AI adoption stalls, [performance gains plateau](https://hbr.org/2026/02/why-ai-adoption-stalls-according-to-industry-data), AI fails to deliver durable impact
+- 2026-01: 96% of developers [don’t fully trust](https://www.sonarsource.com/state-of-code-developer-survey-report.pdf) that AI-generated code is functionally correct
 - 2026-01: engineers who lean on AI to write code [understand it less well](https://www.anthropic.com/research/AI-assistance-coding-skills)
 - 2025-12: AI-generated code contains [more bugs and errors](https://www.techradar.com/pro/security/ai-generated-code-contains-more-bugs-and-errors-than-human-output) than human output
 - 2025-11: With increasing complexity, it gets [harder to check](https://open.substack.com/pub/oneusefulthing/p/on-working-with-wizards) if AI output is correct
