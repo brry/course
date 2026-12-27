@@ -969,7 +969,7 @@ Integrate RStudio-like features to Visual Studio Code. This includes syntax high
 
 <img src="https://github.com/brry/course/raw/master/externalfig/vscode.png" width="600"/>
 
-*Guide provided by Laura Spies, Installation section heavily adapted*
+*Guide provided by Laura Spies, Installation section heavily [adapted](https://github.com/brry/course/commit/778e589)*
 
 ### Step 1: installation
 
