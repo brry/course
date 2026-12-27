@@ -969,50 +969,30 @@ Integrate RStudio-like features to Visual Studio Code. This includes syntax high
 
 <img src="https://github.com/brry/course/raw/master/externalfig/vscode.png" width="600"/>
 
-*Guide provided by Laura Spies*
+*Guide provided by Laura Spies, Installation section heavily adapted*
 
 ### Step 1: installation
 
-1.  install Visual Studio Code from [code.visualstudio.com](https://code.visualstudio.com)
-2.  install R with the section [install](#install)
-3.  install Python from [python.org/downloads](https://www.python.org/downloads/) (hints for [Windows users](https://docs.python.org/using/windows.html)), preferably using the Anaconda distribution
-4.  optional: Set up a dedicated Conda environment for R by running the following command (in the terminal)\
-    *This conda environment has been designated using the name of my folder, `ProFun`.* *You can change the name or use an existing one if you would like.*
-
-``` bash
-conda create -n ProFun r-base=4.4 r-essentials radian -c conda-forge
-```
-
-5.  optional: connect R to Jupyter (in the R console):
-
-``` r
-install.packages("IRkernel")
-IRkernel::installspec(name = 'ir', displayname = 'R (ProFun)')
-install.packages(c("repr", "IRdisplay", "IRkernel"))
-```
-
-6.  install the necessary R packages (in the R console):
+1.  install VSCode, R and Python as prompted in [fpsetup](https://github.com/brry/fpsetup#software-installation-guide)
+2.  install the necessary R packages (in the R console):
 
 ``` r
 install.packages(c("languageserver", "httpgd", "jsonlite", "rmarkdown"))
 ```
 
-7.  install Radian, an improved R console REPL interface (in the terminal):
+3.  install Radian, an improved R console REPL interface (in the terminal):
 
 ``` bash
-pip install -U radian
-# alternatively, if employing Conda:
-conda activate ProFun
-conda install -U radian
+uv tool install radian
 ```
 
-8.  check if the following initiates the R console within the terminal:
+4.  check if the following initiates the R console within the terminal:
 
 ``` bash
 radian
 ```
 
-9.  download the following extensions for VSCode:
+5.  download the following extensions for VSCode:
 
 -   Python
 -   Jupyter
@@ -1029,24 +1009,20 @@ To access the `settings.json` file, press `Ctrl + Shift + P`, then type "Prefere
     "editor.fontSize": 15,
 
     // R Settings
-    "r.rterm.windows": "C:\\Users\\YOUR_USERNAME\\miniconda3\\envs\\ProFun\\Scripts\\radian.exe",
+    "r.rterm.windows": "C:\\Users\\YOUR_USERNAME\\.local\\bin\\radian.exe",
     "r.bracketedPaste": true,
     "r.lsp.path": "C:\\Program Files\\R\\R-4.4.1\\bin\\x64\\R.exe",
 
     // Terminal Profiles for R and Python
     "terminal.integrated.profiles.windows": {
-        "ProFun (Radian)": {
+        "Radian": {
         "path": "C:\\Windows\\System32\\cmd.exe",
-        "args": ["/K", "conda activate ProFun && radian"]
- },
-        "Python (Base)": {
-            "path": "C:\\Windows\\System32\\cmd.exe",
-            "args": ["/K", "conda activate base"]
+        "args": ["/K", "radian"]
  }
  },
 
     // Set Default Terminal Profile to Radian
-    "terminal.integrated.defaultProfile.windows": "ProFun (Radian)",
+    "terminal.integrated.defaultProfile.windows": "Radian",
 
     // Keybindings for R-Specific Behavior
     "r.alwaysUseActiveTerminal": true,
